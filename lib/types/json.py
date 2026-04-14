@@ -1,0 +1,1 @@
+type JavaScriptObjectType = bool | int | float | str | list['JavaScriptObjectType'] | dict[str, 'JavaScriptObjectType']
