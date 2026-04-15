@@ -1,7 +1,7 @@
 [
 	{
 		"source_laboratory": "BIOMEGA MEDICINA DIAGNOSTICA LTDA",
-		"placeholder_format": "{{{0}}} {1} {2}{3} {4} {5} {6} - {7} {8}{9}",
+		"placeholder_format": "{0} {1} {2}{3} {4} {5} {6} - {7} {8}{9}",
 		"placeholder_values": [
 			/*00*/ { "label": "erythrocytes", "raw_value": "hemácias" },
 			/*01*/ { "label": "absolute_value" },

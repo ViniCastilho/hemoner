@@ -1,6 +1,6 @@
 from lib.enums.entity_label import EntityLabel
 from lib.enums.vocabulary_token import VocabularyToken
-from lib.classes.label_token_iteration import LabelTokenIteration
+from lib.classes.label_token_iteration import LabelTokenVariation
 
 entity_labels: set[str] = set()
 for label in EntityLabel:
@@ -62,12 +62,13 @@ label_token_collection: dict[EntityLabel, list[VocabularyToken]] = {
 	],
 }
 
-def get_label_token_collection(label: EntityLabel) -> LabelTokenIteration | None:
+def get_label_token_collection(label: EntityLabel) -> LabelTokenVariation | None:
 	if label in label_token_collection:
-		return LabelTokenIteration(
-			index = 0,
+		return LabelTokenVariation(
 			label = label,
 			tokens = label_token_collection[label],
 		)
+	else:
+		return None
 	#if:
 #def:
