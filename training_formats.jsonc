@@ -209,7 +209,7 @@
 			/*06*/ { "label": "absolute_reference_value_begin" },
 			/*07*/ { "label": "absolute_reference_value_end" },
 			/*08*/ { "label": "magnitude_multiplier", "raw_value": "x103" },
-			/*09*/ { "label": "unit_of_measure" }
+			/*09*/ { "label": "unit_of_measure", "raw_value": "/ul" }
 		]
 	},
 	{
@@ -640,7 +640,7 @@
 	},
 	{
 		"source_laboratory": "Centro de Analises Clinicas Unilab Ltda",
-		"placeholder_format": "{0} {1} {2} {3} {4}",
+		"placeholder_format": "{0} {1} {2}",
 		"placeholder_values": [
 			/*00*/ { "label": "other_cells", "raw_value": "outras" },
 			/*01*/ { "label": "relative_value" },
