@@ -1,7 +1,7 @@
+from spacy.tokens import DocBin
+
 import os;
-from tqdm import tqdm;
 import spacy;
-from spacy.tokens import DocBin;
 
 def convert_training_data(data: list[tuple]):
     nlp = spacy.blank('pt');

@@ -12,7 +12,7 @@ for token in VocabularyToken:
 	vocabulary_tokens.add(token.value)
 #for:
 
-def determine_number_token(x: int | float) -> VocabularyToken:
+def determine_number_vocabulary(x: int | float) -> VocabularyToken:
 	x = abs(x)
 	if x <= 1:
 		return VocabularyToken.SMALL_NUMBER
@@ -68,7 +68,5 @@ def get_label_token_collection(label: EntityLabel) -> LabelTokenVariation | None
 			label = label,
 			tokens = label_token_collection[label],
 		)
-	else:
-		return None
 	#if:
 #def:

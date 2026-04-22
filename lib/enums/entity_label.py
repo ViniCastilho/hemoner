@@ -23,6 +23,7 @@ class EntityLabel(Enum):
 	LEUKOCYTES = 'leukocytes' # leucócitos
 	NEUTROPHILS = 'neutrophils' # neutrófilos
 	MYELOCYTES = 'myelocytes' # mielócitos
+	PROMYELOCYTES = 'promyelocytes' # promielócitos
 	METAMYELOCYTES = 'metamyelocytes' # metamielócitos
 	BAND_NEUTROPHILS = 'band_neutrophils' # bastonetes
 	SEGMENTED_NEUTROPHILS = 'segmented_neutrophils' # segmentados
