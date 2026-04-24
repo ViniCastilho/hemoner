@@ -19,7 +19,7 @@ import re
 
 def load_training_file(ctx: TrainingContext) -> None:
 	content = '[]'
-	with open(ctx.path, encoding='utf-8') as f: content = f.read()
+	with open(ctx.input_path, encoding='utf-8') as f: content = f.read()
 	ctx.file_examples = jsonc.loads(content)
 #def:
 
@@ -43,6 +43,11 @@ def format_raw_value(symbols: PlaceholderValue) -> None:
 def process_file_examples(ctx: TrainingContext) -> None:
 	for raw in ctx.file_examples:
 		valid = TrainingEntry.model_validate(raw)
+		if valid.source_laboratory in ctx.lab_histogram:
+			ctx.lab_histogram[valid.source_laboratory] += 1
+		else:
+			ctx.lab_histogram[valid.source_laboratory] = 1
+		#if:
 		if valid.placeholder_format in ctx.format_histogram:
 			ctx.format_histogram[valid.placeholder_format] += 1
 		else:
