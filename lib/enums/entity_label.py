@@ -1,16 +1,15 @@
 from enum import Enum
 
 class EntityLabel(Enum):
-	UNRECOGNIZED = 'unrecognized'
 	BLANK_VALUE = 'blank_value'
 	ABSOLUTE_VALUE = 'absolute_value'
-	ABSOLUTE_REFERENCE_VALUE = 'absolute_reference_value' # exemplo: 128 a 256
-	ABSOLUTE_REFERENCE_VALUE_BEGIN = 'absolute_reference_value_begin' # exemplo: 128
-	ABSOLUTE_REFERENCE_VALUE_END = 'absolute_reference_value_end' # exemplo: 256
+	ABSOLUTE_REFERENCE_INTERVAL_POINT = 'absolute_reference_interval_point'
+	ABSOLUTE_REFERENCE_INTERVAL_MIN = 'absolute_reference_interval_min'
+	ABSOLUTE_REFERENCE_INTERVAL_MAX = 'absolute_reference_interval_max'
 	RELATIVE_VALUE = 'relative_value'
-	RELATIVE_REFERENCE_VALUE = 'relative_reference_value' # exemplo: 16 a 32
-	RELATIVE_REFERENCE_VALUE_BEGIN = 'relative_reference_value_begin' # exemplo: 16
-	RELATIVE_REFERENCE_VALUE_END = 'relative_reference_value_end' # exemplo: 32
+	RELATIVE_REFERENCE_INTERVAL_POINT = 'relative_reference_interval_point'
+	RELATIVE_REFERENCE_INTERVAL_MIN = 'relative_reference_interval_min'
+	RELATIVE_REFERENCE_INTERVAL_MAX = 'relative_reference_interval_max'
 	UNIT_OF_MEASURE = 'unit_of_measure'
 	MAGNITUDE_MULTIPLIER = 'magnitude_multiplier' # milhões, et cetera
 	ERYTHROCYTES = 'erythrocytes' # eritrócitoshemácias

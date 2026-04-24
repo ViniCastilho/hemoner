@@ -9,8 +9,8 @@
 			/*03*/ { "label": "unit_of_measure", "raw_values": ["/ul"] },
 			/*04*/ { "label": "absolute_value" },
 			/*05*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*06*/ { "label": "absolute_reference_value_begin" },
-			/*07*/ { "label": "absolute_reference_value_end" },
+			/*06*/ { "label": "absolute_reference_interval_min" },
+			/*07*/ { "label": "absolute_reference_interval_max" },
 			/*08*/ { "label": "magnitude_multiplier", "raw_values": ["x106"] },
 			/*09*/ { "label": "unit_of_measure", "raw_values": ["/ul"] }
 		]
@@ -24,8 +24,8 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] }
 		]
 	},
@@ -38,8 +38,8 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "relative_value" },
 			/*04*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["%"] }
 		]
 	},
@@ -52,8 +52,8 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["fl"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["fl"] }
 		]
 	},
@@ -66,8 +66,8 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["pg"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["pg"] }
 		]
 	},
@@ -80,8 +80,8 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] }
 		]
 	},
@@ -94,8 +94,8 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "relative_value" },
 			/*04*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["%"] }
 		]
 	},
@@ -111,8 +111,8 @@
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["ul"] },
 			/*06*/ { "label": "absolute_value" },
 			/*07*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*08*/ { "label": "absolute_reference_value_begin" },
-			/*09*/ { "label": "absolute_reference_value_end" },
+			/*08*/ { "label": "absolute_reference_interval_min" },
+			/*09*/ { "label": "absolute_reference_interval_max" },
 			/*10*/ { "label": "unit_of_measure", "raw_values": ["/ul"] }
 		]
 	},
@@ -127,8 +127,8 @@
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["ul"] },
 			/*05*/ { "label": "relative_value" },
 			/*06*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" },
 			/*09*/ { "label": "unit_of_measure", "raw_values": ["/ul"] }
 		]
 	},
@@ -143,8 +143,8 @@
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["ul"] },
 			/*05*/ { "label": "relative_value" },
 			/*06*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" },
 			/*09*/ { "label": "unit_of_measure", "raw_values": ["/ul"] }
 		]
 	},
@@ -159,8 +159,8 @@
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["ul"] },
 			/*05*/ { "label": "relative_value" },
 			/*06*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" },
 			/*09*/ { "label": "unit_of_measure", "raw_values": ["/ul"] }
 		]
 	},
@@ -175,8 +175,8 @@
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["ul"] },
 			/*05*/ { "label": "relative_value" },
 			/*06*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" },
 			/*09*/ { "label": "unit_of_measure", "raw_values": ["/ul"] }
 		]
 	},
@@ -191,8 +191,8 @@
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["ul"] },
 			/*05*/ { "label": "relative_value" },
 			/*06*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" },
 			/*09*/ { "label": "unit_of_measure", "raw_values": ["/ul"] }
 		]
 	},
@@ -206,8 +206,8 @@
 			/*03*/ { "label": "unit_of_measure", "raw_values": ["/ul"] },
 			/*04*/ { "label": "absolute_value" },
 			/*05*/ { "label": "blank_value", "raw_values": ["---"] },
-			/*06*/ { "label": "absolute_reference_value_begin" },
-			/*07*/ { "label": "absolute_reference_value_end" },
+			/*06*/ { "label": "absolute_reference_interval_min" },
+			/*07*/ { "label": "absolute_reference_interval_max" },
 			/*08*/ { "label": "magnitude_multiplier", "raw_values": ["x103"] },
 			/*09*/ { "label": "unit_of_measure", "raw_values": ["/ul"] }
 		]
@@ -220,8 +220,8 @@
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "magnitude_multiplier", "raw_values": ["milhoes"] },
 			/*03*/ { "label": "unit_of_measure", "raw_values": ["/mm3"] },
-			/*04*/ { "label": "absolute_reference_value_begin" },
-			/*05*/ { "label": "absolute_reference_value_end" }
+			/*04*/ { "label": "absolute_reference_interval_min" },
+			/*05*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -231,8 +231,8 @@
 			/*00*/ { "label": "hemoglobin", "raw_values": ["hemoglobina"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -242,8 +242,8 @@
 			/*00*/ { "label": "hematocrit", "raw_values": ["hematocrito"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" }
 		]
 	},
 	{
@@ -253,8 +253,8 @@
 			/*00*/ { "label": "mean_corpuscular_volume", "raw_values": ["v.c.m"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["fl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -264,8 +264,8 @@
 			/*00*/ { "label": "mean_corpuscular_hemoglobin", "raw_values": ["h.c.m"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["fl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -275,8 +275,8 @@
 			/*00*/ { "label": "mean_corpuscular_hemoglobin_concentration", "raw_values": ["c.h.c.m"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -286,8 +286,8 @@
 			/*00*/ { "label": "red_cell_distribution_width", "raw_values": ["rdw"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" }
 		]
 	},
 	{
@@ -297,8 +297,8 @@
 			/*00*/ { "label": "platelets", "raw_values": ["plaquetas"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["/mm3"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -308,8 +308,8 @@
 			/*00*/ { "label": "mean_platelet_volume", "raw_values": ["m.p.v"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["fl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -318,8 +318,8 @@
 		"placeholder_values": [
 			/*00*/ { "label": "leukocytes", "raw_values": ["leucocitos"] },
 			/*01*/ { "label": "absolute_value" },
-			/*02*/ { "label": "absolute_reference_value_begin" },
-			/*03*/ { "label": "absolute_reference_value_end" }
+			/*02*/ { "label": "absolute_reference_interval_min" },
+			/*03*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -329,10 +329,10 @@
 			/*00*/ { "label": "neutrophils", "raw_values": ["neutrofilos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -342,10 +342,10 @@
 			/*00*/ { "label": "metamyelocytes", "raw_values": ["metamielocitos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -355,10 +355,10 @@
 			/*00*/ { "label": "band_neutrophils", "raw_values": ["bastonetes"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -368,10 +368,10 @@
 			/*00*/ { "label": "segmented_neutrophils", "raw_values": ["segmentados"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -381,10 +381,10 @@
 			/*00*/ { "label": "eosinophils", "raw_values": ["eosinofilos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -394,10 +394,10 @@
 			/*00*/ { "label": "eosinophils", "raw_values": ["eosinofilos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -407,10 +407,10 @@
 			/*00*/ { "label": "basophils", "raw_values": ["basofilos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -420,10 +420,10 @@
 			/*00*/ { "label": "lymphocytes", "raw_values": ["linfocitos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -433,10 +433,10 @@
 			/*00*/ { "label": "monocytes", "raw_values": ["monocitos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -446,8 +446,8 @@
 			/*00*/ { "label": "plasmocytes", "raw_values": ["plasmocitos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value" },
-			/*04*/ { "label": "absolute_reference_value" }
+			/*03*/ { "label": "relative_reference_interval_point" },
+			/*04*/ { "label": "absolute_reference_interval_point" }
 		]
 	},
 	{
@@ -458,8 +458,8 @@
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "magnitude_multiplier", "raw_values": ["10(6)"] },
 			/*03*/ { "label": "unit_of_measure", "raw_values": ["/mm3"] },
-			/*04*/ { "label": "absolute_reference_value_begin" },
-			/*05*/ { "label": "absolute_reference_value_end" }
+			/*04*/ { "label": "absolute_reference_interval_min" },
+			/*05*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -469,8 +469,8 @@
 			/*00*/ { "label": "hemoglobin", "raw_values": ["hemoglobina"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -480,8 +480,8 @@
 			/*00*/ { "label": "hematocrit", "raw_values": ["hematócrito"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" }
 		]
 	},
 	{
@@ -491,8 +491,8 @@
 			/*00*/ { "label": "mean_corpuscular_volume", "raw_values": ["v.c.m"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["fl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -502,8 +502,8 @@
 			/*00*/ { "label": "mean_corpuscular_hemoglobin", "raw_values": ["h.c.m"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["pg"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -513,8 +513,8 @@
 			/*00*/ { "label": "mean_corpuscular_hemoglobin_concentration", "raw_values": ["c.h.c.m"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" }
 		]
 	},
 	{
@@ -524,8 +524,8 @@
 			/*00*/ { "label": "red_cell_distribution_width", "raw_values": ["r.d.w"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" }
 		]
 	},
 	{
@@ -534,8 +534,8 @@
 		"placeholder_values": [
 			/*00*/ { "label": "leukocytes", "raw_values": ["leucócitos"] },
 			/*01*/ { "label": "absolute_value" },
-			/*02*/ { "label": "absolute_reference_value_begin" },
-			/*03*/ { "label": "absolute_reference_value_end" }
+			/*02*/ { "label": "absolute_reference_interval_min" },
+			/*03*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -545,10 +545,10 @@
 			/*00*/ { "label": "neutrophils", "raw_values": ["neutrófilos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -558,8 +558,8 @@
 			/*00*/ { "label": "band_neutrophils", "raw_values": ["bastonetes"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_end" },
-			/*04*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_max" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -569,10 +569,10 @@
 			/*00*/ { "label": "segmented_neutrophils", "raw_values": ["segmentados"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -582,10 +582,10 @@
 			/*00*/ { "label": "eosinophils", "raw_values": ["eosinófilos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -595,10 +595,10 @@
 			/*00*/ { "label": "basophils", "raw_values": ["basófilos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -608,10 +608,10 @@
 			/*00*/ { "label": "lymphocytes", "raw_values": ["linfócitos típicos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -621,8 +621,8 @@
 			/*00*/ { "label": "atypical_lymphocytes", "raw_values": ["linfócitos atípicos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value" },
-			/*04*/ { "label": "absolute_reference_value" }
+			/*03*/ { "label": "relative_reference_interval_point" },
+			/*04*/ { "label": "absolute_reference_interval_point" }
 		]
 	},
 	{
@@ -632,10 +632,10 @@
 			/*00*/ { "label": "monocytes", "raw_values": ["monócitos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
-			/*05*/ { "label": "absolute_reference_value_begin" },
-			/*06*/ { "label": "absolute_reference_value_end" }
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -653,8 +653,8 @@
 		"placeholder_values": [
 			/*00*/ { "label": "mean_platelet_volume", "raw_values": ["v.p.m"] },
 			/*01*/ { "label": "relative_value" },
-			/*02*/ { "label": "relative_reference_value_begin" },
-			/*03*/ { "label": "relative_reference_value_end" }
+			/*02*/ { "label": "relative_reference_interval_min" },
+			/*03*/ { "label": "relative_reference_interval_max" }
 		]
 	},
 	{
@@ -665,8 +665,8 @@
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "magnitude_multiplier", "raw_values": ["milhões"] },
 			/*03*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*04*/ { "label": "absolute_reference_value_begin" },
-			/*05*/ { "label": "absolute_reference_value_end" },
+			/*04*/ { "label": "absolute_reference_interval_min" },
+			/*05*/ { "label": "absolute_reference_interval_max" },
 			/*06*/ { "label": "magnitude_multiplier", "raw_values": ["milhões"] },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
@@ -678,8 +678,8 @@
 			/*00*/ { "label": "hemoglobin", "raw_values": ["hemoglobina"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] }
 		]
 	},
@@ -690,8 +690,8 @@
 			/*00*/ { "label": "hematocrit", "raw_values": ["hematócrito"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["%"] }
 		]
 	},
@@ -702,8 +702,8 @@
 			/*00*/ { "label": "mean_corpuscular_volume", "raw_values": ["volume corp. médio (vcm)"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["fl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["fl"] }
 		]
 	},
@@ -714,8 +714,8 @@
 			/*00*/ { "label": "mean_corpuscular_hemoglobin", "raw_values": ["hemoglobina corp. média (hcm)"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["pg"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["pg"] }
 		]
 	},
@@ -726,8 +726,8 @@
 			/*00*/ { "label": "mean_corpuscular_hemoglobin_concentration", "raw_values": ["concentração hemoglobina (chcm"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] }
 		]
 	},
@@ -738,8 +738,8 @@
 			/*00*/ { "label": "red_cell_distribution_width", "raw_values": ["rdw"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["%"] }
 		]
 	},
@@ -750,8 +750,8 @@
 			/*00*/ { "label": "leukocytes", "raw_values": ["leucócitos totais"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -762,11 +762,11 @@
 			/*00*/ { "label": "band_neutrophils", "raw_values": ["bastonetes"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*06*/ { "label": "absolute_reference_value_begin" },
-			/*07*/ { "label": "absolute_reference_value_end" },
+			/*06*/ { "label": "absolute_reference_interval_min" },
+			/*07*/ { "label": "absolute_reference_interval_max" },
 			/*08*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -777,11 +777,11 @@
 			/*00*/ { "label": "segmented_neutrophils", "raw_values": ["segmentados"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*06*/ { "label": "absolute_reference_value_begin" },
-			/*07*/ { "label": "absolute_reference_value_end" },
+			/*06*/ { "label": "absolute_reference_interval_min" },
+			/*07*/ { "label": "absolute_reference_interval_max" },
 			/*08*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -792,11 +792,11 @@
 			/*00*/ { "label": "eosinophils", "raw_values": ["eosinófilos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*06*/ { "label": "absolute_reference_value_begin" },
-			/*07*/ { "label": "absolute_reference_value_end" },
+			/*06*/ { "label": "absolute_reference_interval_min" },
+			/*07*/ { "label": "absolute_reference_interval_max" },
 			/*08*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -807,11 +807,11 @@
 			/*00*/ { "label": "basophils", "raw_values": ["basófilos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*06*/ { "label": "absolute_reference_value_begin" },
-			/*07*/ { "label": "absolute_reference_value_end" },
+			/*06*/ { "label": "absolute_reference_interval_min" },
+			/*07*/ { "label": "absolute_reference_interval_max" },
 			/*08*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -822,11 +822,11 @@
 			/*00*/ { "label": "lymphocytes", "raw_values": ["linfócitos típicos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*06*/ { "label": "absolute_reference_value_begin" },
-			/*07*/ { "label": "absolute_reference_value_end" },
+			/*06*/ { "label": "absolute_reference_interval_min" },
+			/*07*/ { "label": "absolute_reference_interval_max" },
 			/*08*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -837,11 +837,11 @@
 			/*00*/ { "label": "monocytes", "raw_values": ["monócitos"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "absolute_value" },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*06*/ { "label": "absolute_reference_value_begin" },
-			/*07*/ { "label": "absolute_reference_value_end" },
+			/*06*/ { "label": "absolute_reference_interval_min" },
+			/*07*/ { "label": "absolute_reference_interval_max" },
 			/*08*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -852,8 +852,8 @@
 			/*00*/ { "label": "platelets", "raw_values": ["plaquetas"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["/mm3"] }
 		]
 	},
@@ -865,8 +865,8 @@
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "magnitude_multiplier", "raw_values": ["milhões"] },
 			/*03*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*04*/ { "label": "absolute_reference_value_begin" },
-			/*05*/ { "label": "absolute_reference_value_end" },
+			/*04*/ { "label": "absolute_reference_interval_min" },
+			/*05*/ { "label": "absolute_reference_interval_max" },
 			/*06*/ { "label": "magnitude_multiplier", "raw_values": ["milhões"] },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
@@ -878,8 +878,8 @@
 			/*00*/ { "label": "hemoglobin", "raw_values": ["hemoglobina"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] }
 		]
 	},
@@ -890,8 +890,8 @@
 			/*00*/ { "label": "hematocrit", "raw_values": ["hematócrito"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["%"] }
 		]
 	},
@@ -902,8 +902,8 @@
 			/*00*/ { "label": "mean_corpuscular_volume", "raw_values": ["vcm"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["µm³"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["µm³"] }
 		]
 	},
@@ -914,8 +914,8 @@
 			/*00*/ { "label": "mean_corpuscular_hemoglobin", "raw_values": ["hcm"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["pg"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["pg"] }
 		]
 	},
@@ -926,8 +926,8 @@
 			/*00*/ { "label": "mean_corpuscular_hemoglobin_concentration", "raw_values": ["chcm"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] }
 		]
 	},
@@ -938,8 +938,8 @@
 			/*00*/ { "label": "red_cell_distribution_width", "raw_values": ["rdw"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["%"] }
 		]
 	},
@@ -950,8 +950,8 @@
 			/*00*/ { "label": "leukocytes", "raw_values": ["leucócitos"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["/mm ³"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -975,10 +975,10 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm ³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" }
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -990,10 +990,10 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm ³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" }
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -1005,10 +1005,10 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm ³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" }
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -1020,10 +1020,10 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm ³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" }
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -1035,10 +1035,10 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm ³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" }
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -1050,10 +1050,10 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm ³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" }
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -1065,10 +1065,10 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm ³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" }
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -1080,10 +1080,10 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm ³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
-			/*07*/ { "label": "absolute_reference_value_begin" },
-			/*08*/ { "label": "absolute_reference_value_end" }
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
+			/*07*/ { "label": "absolute_reference_interval_min" },
+			/*08*/ { "label": "absolute_reference_interval_max" }
 		]
 	},
 	{
@@ -1094,9 +1094,9 @@
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "magnitude_multiplier", "raw_values": ["mil"] },
 			/*03*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*04*/ { "label": "absolute_reference_value_begin" },
+			/*04*/ { "label": "absolute_reference_interval_min" },
 			/*05*/ { "label": "magnitude_multiplier", "raw_values": ["mil"] },
-			/*06*/ { "label": "absolute_reference_value_end" },
+			/*06*/ { "label": "absolute_reference_interval_max" },
 			/*07*/ { "label": "magnitude_multiplier", "raw_values": ["mil"] },
 			/*08*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
@@ -1109,8 +1109,8 @@
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "magnitude_multiplier", "raw_values": ["milhões"] },
 			/*03*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*04*/ { "label": "absolute_reference_value_begin" },
-			/*05*/ { "label": "absolute_reference_value_end" },
+			/*04*/ { "label": "absolute_reference_interval_min" },
+			/*05*/ { "label": "absolute_reference_interval_max" },
 			/*06*/ { "label": "magnitude_multiplier", "raw_values": ["milhões"] },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
@@ -1122,8 +1122,8 @@
 			/*00*/ { "label": "hemoglobin", "raw_values": ["hemoglobina"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] }
 		]
 	},
@@ -1134,8 +1134,8 @@
 			/*00*/ { "label": "hematocrit", "raw_values": ["hematócrito"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["%"] }
 		]
 	},
@@ -1146,8 +1146,8 @@
 			/*00*/ { "label": "mean_corpuscular_volume", "raw_values": ["v.c.m"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["fl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["fl"] }
 		]
 	},
@@ -1158,8 +1158,8 @@
 			/*00*/ { "label": "mean_corpuscular_hemoglobin", "raw_values": ["h.c.m"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["pg"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["pg"] }
 		]
 	},
@@ -1170,8 +1170,8 @@
 			/*00*/ { "label": "mean_corpuscular_hemoglobin_concentration", "raw_values": ["c.h.c.m"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] }
 		]
 	},
@@ -1182,8 +1182,8 @@
 			/*00*/ { "label": "red_cell_distribution_width", "raw_values": ["rdw"] },
 			/*01*/ { "label": "relative_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*03*/ { "label": "relative_reference_value_begin" },
-			/*04*/ { "label": "relative_reference_value_end" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["%"] }
 		]
 	},
@@ -1194,8 +1194,8 @@
 			/*00*/ { "label": "leukocytes", "raw_values": ["leucócitos"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -1208,9 +1208,9 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*05*/ { "label": "relative_reference_value" },
+			/*05*/ { "label": "relative_reference_interval_point" },
 			/*06*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*07*/ { "label": "absolute_reference_value" },
+			/*07*/ { "label": "absolute_reference_interval_point" },
 			/*08*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -1223,9 +1223,9 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*05*/ { "label": "relative_reference_value" },
+			/*05*/ { "label": "relative_reference_interval_point" },
 			/*06*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*07*/ { "label": "absolute_reference_value" },
+			/*07*/ { "label": "absolute_reference_interval_point" },
 			/*08*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -1238,24 +1238,9 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*05*/ { "label": "relative_reference_value" },
+			/*05*/ { "label": "relative_reference_interval_point" },
 			/*06*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*07*/ { "label": "absolute_reference_value" },
-			/*08*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
-		]
-	},
-	{
-		"source_laboratory": "GRUPO MASTELLINI LTDA",
-		"placeholder_format": "{0}..........:{1} {2} {3} {4} {5} {6} {7} {8}",
-		"placeholder_values": [
-			/*00*/ { "label": "metamyelocytes", "raw_values": ["metamielócitos"] },
-			/*01*/ { "label": "relative_value" },
-			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*03*/ { "label": "absolute_value" },
-			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*05*/ { "label": "relative_reference_value" },
-			/*06*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*07*/ { "label": "absolute_reference_value" },
+			/*07*/ { "label": "absolute_reference_interval_point" },
 			/*08*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -1268,11 +1253,11 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*08*/ { "label": "absolute_reference_value_begin" },
-			/*09*/ { "label": "absolute_reference_value_end" },
+			/*08*/ { "label": "absolute_reference_interval_min" },
+			/*09*/ { "label": "absolute_reference_interval_max" },
 			/*10*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -1285,11 +1270,11 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*08*/ { "label": "absolute_reference_value_begin" },
-			/*09*/ { "label": "absolute_reference_value_end" },
+			/*08*/ { "label": "absolute_reference_interval_min" },
+			/*09*/ { "label": "absolute_reference_interval_max" },
 			/*10*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -1302,11 +1287,11 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*08*/ { "label": "absolute_reference_value_begin" },
-			/*09*/ { "label": "absolute_reference_value_end" },
+			/*08*/ { "label": "absolute_reference_interval_min" },
+			/*09*/ { "label": "absolute_reference_interval_max" },
 			/*10*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -1319,11 +1304,11 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*08*/ { "label": "absolute_reference_value_begin" },
-			/*09*/ { "label": "absolute_reference_value_end" },
+			/*08*/ { "label": "absolute_reference_interval_min" },
+			/*09*/ { "label": "absolute_reference_interval_max" },
 			/*10*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -1347,11 +1332,11 @@
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
 			/*03*/ { "label": "absolute_value" },
 			/*04*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*05*/ { "label": "relative_reference_value_begin" },
-			/*06*/ { "label": "relative_reference_value_end" },
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*08*/ { "label": "absolute_reference_value_begin" },
-			/*09*/ { "label": "absolute_reference_value_end" },
+			/*08*/ { "label": "absolute_reference_interval_min" },
+			/*09*/ { "label": "absolute_reference_interval_max" },
 			/*10*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
@@ -1362,9 +1347,9 @@
 			/*00*/ { "label": "platelets", "raw_values": ["plaquetas"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
-			/*03*/ { "label": "absolute_reference_value_begin" },
-			/*04*/ { "label": "absolute_reference_value_end" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
-	},
+	}
 ]
