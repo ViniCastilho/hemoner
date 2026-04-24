@@ -1,0 +1,5 @@
+jstyleson
+pdfplumber
+pydantic
+spacy
+tabulate
