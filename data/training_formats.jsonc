@@ -51,7 +51,7 @@
 		"laboratory_id": "28.966.389/0025-10",
 		"placeholder_format": "{0} {1} {2} {3} {4} {5} - {6} {7}",
 		"placeholder_values": [
-			/*00*/ { "label": "mean_corpuscular_volume", "raw_values": ["vcm"] },
+			/*00*/ { "label": "mean_corpuscular_volume", "raw_values": ["v c m"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["fl"] },
 			/*03*/ { "label": "absolute_value" },
@@ -66,7 +66,7 @@
 		"laboratory_id": "28.966.389/0025-10",
 		"placeholder_format": "{0} {1} {2} {3} {4} {5} - {6} {7}",
 		"placeholder_values": [
-			/*00*/ { "label": "mean_corpuscular_hemoglobin", "raw_values": ["hcm"] },
+			/*00*/ { "label": "mean_corpuscular_hemoglobin", "raw_values": ["h c m"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["pg"] },
 			/*03*/ { "label": "absolute_value" },
@@ -81,7 +81,7 @@
 		"laboratory_id": "28.966.389/0025-10",
 		"placeholder_format": "{0} {1} {2} {3} {4} {5} - {6} {7}",
 		"placeholder_values": [
-			/*00*/ { "label": "mean_corpuscular_hemoglobin_concentration", "raw_values": ["chcm"] },
+			/*00*/ { "label": "mean_corpuscular_hemoglobin_concentration", "raw_values": ["c h c m"] },
 			/*01*/ { "label": "absolute_value" },
 			/*02*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
 			/*03*/ { "label": "absolute_value" },
@@ -212,11 +212,11 @@
 	{
 		"laboratory_name": "BIOMEGA MEDICINA DIAGNOSTICA LTDA",
 		"laboratory_id": "28.966.389/0025-10",
-		"placeholder_format": "{0} {1} {2}{3} {4} {5} {6} - {7} {8}{9}",
+		"placeholder_format": "{0} {1} {2}{3} {4} {5} {6} - {7}{8}{9}",
 		"placeholder_values": [
 			/*00*/ { "label": "platelets", "raw_values": ["plaquetas"] },
 			/*01*/ { "label": "absolute_value" },
-			/*02*/ { "label": "magnitude_multiplier", "raw_values": ["x10 3"] },
+			/*02*/ { "label": "magnitude_multiplier", "raw_values": ["x103"] },
 			/*03*/ { "label": "unit_of_measure", "raw_values": ["/ul"] },
 			/*04*/ { "label": "absolute_value" },
 			/*05*/ { "label": "blank_value", "raw_values": ["---"] },
@@ -282,7 +282,7 @@
 		"placeholder_values": [
 			/*00*/ { "label": "mean_corpuscular_hemoglobin", "raw_values": ["h.c.m"] },
 			/*01*/ { "label": "absolute_value" },
-			/*02*/ { "label": "unit_of_measure", "raw_values": ["fl"] },
+			/*02*/ { "label": "unit_of_measure", "raw_values": ["pg"] },
 			/*03*/ { "label": "absolute_reference_interval_min" },
 			/*04*/ { "label": "absolute_reference_interval_max" }
 		]
@@ -968,7 +968,7 @@
 	{
 		"laboratory_name": "MACEDO & PEREZ LTDA",
         "laboratory_id": "10.175.279/0001-06",
-        "placeholder_format": "{0} {1} {2} {3} a {4}{5}",
+        "placeholder_format": "{0} {1} {2} {3} a {4} {5}",
 		"placeholder_values": [
 			/*00*/ { "label": "mean_corpuscular_volume", "raw_values": ["vcm"] },
 			/*01*/ { "label": "absolute_value" },
@@ -1219,9 +1219,25 @@
 		]
 	},
 	{
+		"laboratory_name": "MACEDO & PEREZ LTDA",
+        "laboratory_id": "10.175.279/0001-06",
+        "placeholder_format": "{0} {1} {2}{3} {4} {5} a {6} {7}{8}",
+		"placeholder_values": [
+			/*00*/ { "label": "platelets", "raw_values": ["plaquetas"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "magnitude_multiplier", "raw_values": ["mil"] },
+			/*03*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] },
+			/*04*/ { "label": "absolute_reference_interval_min" },
+			/*05*/ { "label": "magnitude_multiplier", "raw_values": ["mil"] },
+			/*06*/ { "label": "absolute_reference_interval_max" },
+			/*07*/ { "label": "magnitude_multiplier", "raw_values": ["mil"] },
+			/*08*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
+		]
+	},
+	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}...........:{1} {2}{3} {4} a {5} {6}{7}",
+        "placeholder_format": "{0}...........: {1} {2}{3} {4} a {5} {6}{7}",
 		"placeholder_values": [
 			/*00*/ { "label": "erythrocytes", "raw_values": ["eritrócitos"] },
 			/*01*/ { "label": "absolute_value" },
@@ -1236,7 +1252,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}...........:{1} {2} {3} a {4} {5}",
+        "placeholder_format": "{0}...........: {1} {2} {3} a {4} {5}",
 		"placeholder_values": [
 			/*00*/ { "label": "hemoglobin", "raw_values": ["hemoglobina"] },
 			/*01*/ { "label": "absolute_value" },
@@ -1249,7 +1265,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}...........:{1} {2} {3} a {4} {5}",
+        "placeholder_format": "{0}...........: {1} {2} {3} a {4} {5}",
 		"placeholder_values": [
 			/*00*/ { "label": "hematocrit", "raw_values": ["hematócrito"] },
 			/*01*/ { "label": "relative_value" },
@@ -1262,7 +1278,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}.................:{1} {2} {3} a {4} {5}",
+        "placeholder_format": "{0}.................: {1} {2} {3} a {4} {5}",
 		"placeholder_values": [
 			/*00*/ { "label": "mean_corpuscular_volume", "raw_values": ["v.c.m"] },
 			/*01*/ { "label": "absolute_value" },
@@ -1275,7 +1291,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}.................:{1} {2} {3} a {4} {5}",
+        "placeholder_format": "{0}.................: {1} {2} {3} a {4} {5}",
 		"placeholder_values": [
 			/*00*/ { "label": "mean_corpuscular_hemoglobin", "raw_values": ["h.c.m"] },
 			/*01*/ { "label": "absolute_value" },
@@ -1288,7 +1304,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}...............:{1} {2} {3} a {4} {5}",
+        "placeholder_format": "{0}...............: {1} {2} {3} a {4} {5}",
 		"placeholder_values": [
 			/*00*/ { "label": "mean_corpuscular_hemoglobin_concentration", "raw_values": ["c.h.c.m"] },
 			/*01*/ { "label": "absolute_value" },
@@ -1301,7 +1317,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}...................:{1} {2} {3} a {4} {5}",
+        "placeholder_format": "{0}...................: {1} {2} {3} a {4} {5}",
 		"placeholder_values": [
 			/*00*/ { "label": "red_cell_distribution_width", "raw_values": ["rdw"] },
 			/*01*/ { "label": "relative_value" },
@@ -1314,7 +1330,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}.............:{1} {2} {3} a {4} {5}",
+        "placeholder_format": "{0}.............: {1} {2} {3} a {4} {5}",
 		"placeholder_values": [
 			/*00*/ { "label": "leukocytes", "raw_values": ["leucócitos"] },
 			/*01*/ { "label": "absolute_value" },
@@ -1327,7 +1343,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}.......:{1} {2} {3} {4} {5} {6} {7} {8}",
+        "placeholder_format": "{0}.......: {1} {2} {3} {4} {5} {6} {7} {8}",
 		"placeholder_values": [
 			/*00*/ { "label": "promyelocytes", "raw_values": ["promielócitos"] },
 			/*01*/ { "label": "relative_value" },
@@ -1343,7 +1359,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}..........:{1} {2} {3} {4} {5} {6} {7} {8}",
+        "placeholder_format": "{0}..........: {1} {2} {3} {4} {5} {6} {7} {8}",
 		"placeholder_values": [
 			/*00*/ { "label": "myelocytes", "raw_values": ["mielócitos"] },
 			/*01*/ { "label": "relative_value" },
@@ -1359,7 +1375,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}......:{1} {2} {3} {4} {5} {6} {7} {8}",
+        "placeholder_format": "{0}......: {1} {2} {3} {4} {5} {6} {7} {8}",
 		"placeholder_values": [
 			/*00*/ { "label": "metamyelocytes", "raw_values": ["metamielócitos"] },
 			/*01*/ { "label": "relative_value" },
@@ -1375,7 +1391,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}............:{1} {2} {3} {4} {5} a {6} {7} {8} a {9} {10}",
+        "placeholder_format": "{0}............: {1} {2} {3} {4} {5} a {6} {7} {8} a {9} {10}",
 		"placeholder_values": [
 			/*00*/ { "label": "segmented_neutrophils", "raw_values": ["segmentados"] },
 			/*01*/ { "label": "relative_value" },
@@ -1393,7 +1409,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}............:{1} {2} {3} {4} {5} a {6} {7} {8} a {9} {10}",
+        "placeholder_format": "{0}............: {1} {2} {3} {4} {5} a {6} {7} {8} a {9} {10}",
 		"placeholder_values": [
 			/*00*/ { "label": "eosinophils", "raw_values": ["eosinófilos"] },
 			/*01*/ { "label": "relative_value" },
@@ -1411,7 +1427,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}..............:{1} {2} {3} {4} {5} a {6} {7} {8} a {9} {10}",
+        "placeholder_format": "{0}..............: {1} {2} {3} {4} {5} a {6} {7} até {8} {9}",
 		"placeholder_values": [
 			/*00*/ { "label": "basophils", "raw_values": ["basófilos"] },
 			/*01*/ { "label": "relative_value" },
@@ -1421,15 +1437,14 @@
 			/*05*/ { "label": "relative_reference_interval_min" },
 			/*06*/ { "label": "relative_reference_interval_max" },
 			/*07*/ { "label": "unit_of_measure", "raw_values": ["%"] },
-			/*08*/ { "label": "absolute_reference_interval_min" },
-			/*09*/ { "label": "absolute_reference_interval_max" },
-			/*10*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
+			/*08*/ { "label": "absolute_reference_interval_max" },
+			/*09*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
 	},
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}.............:{1} {2} {3} {4} {5} a {6} {7} {8} a {9} {10}",
+        "placeholder_format": "{0}.............: {1} {2} {3} {4} {5} a {6} {7} {8} a {9} {10}",
 		"placeholder_values": [
 			/*00*/ { "label": "lymphocytes", "raw_values": ["linfócitos"] },
 			/*01*/ { "label": "relative_value" },
@@ -1447,7 +1462,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}....:{1} {2} {3} {4}",
+        "placeholder_format": "{0}....: {1} {2} {3} {4}",
 		"placeholder_values": [
 			/*00*/ { "label": "atypical_lymphocytes", "raw_values": ["linfócitos atípicos"] },
 			/*01*/ { "label": "relative_value" },
@@ -1459,7 +1474,7 @@
 	{
 		"laboratory_name": "GRUPO MASTELLINI LTDA",
         "laboratory_id": "11.082.876/0017-08",
-        "placeholder_format": "{0}..............:{1} {2} {3} {4} {5} a {6} {7} {8} a {9} {10}",
+        "placeholder_format": "{0}..............: {1} {2} {3} {4} {5} a {6} {7} {8} a {9} {10}",
 		"placeholder_values": [
 			/*00*/ { "label": "monocytes", "raw_values": ["monócitos"] },
 			/*01*/ { "label": "relative_value" },

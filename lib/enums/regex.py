@@ -1,8 +1,8 @@
 from enum import Enum
 
 class Regex(Enum):
-    EUROPEAN_NUMBER = r'[0-9]{1,3}((\.|\s)[0-9]{3})*(,[0-9]+)?'
-    AMERICAN_NUMBER = r'[0-9]{1,3}(,[0-9]{3})*(\.[0-9]+)?'
+    EUROPEAN_NUMBER = r'[0-9]{1,3}((\.|)[0-9]{3})*(,[0-9]+)?'
+    AMERICAN_NUMBER = r'[0-9]{1,3}((,|)[0-9]{3})*(\.[0-9]+)?'
     DOCUMENT_NUMBER = f'(?:{EUROPEAN_NUMBER}(?![0-9.,]))|({AMERICAN_NUMBER})'
     EXCEPT_AMERICAN_VALID = r'[^0-9\.]'
     EXCEPT_EUROPEAN_VALID = r'[^0-9,]'
