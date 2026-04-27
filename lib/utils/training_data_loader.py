@@ -4,6 +4,8 @@ from lib.classes.training_entry import TrainingEntry
 from lib.classes.ner_training_data import NERTrainingData
 
 from lib.enums.regex import Regex
+from lib.enums.simple_label import SimpleLabel
+from lib.enums.entity_label import EntityLabel
 
 from lib.types.ner_entity import NEREntityType
 
@@ -16,6 +18,8 @@ from string import Formatter
 
 import jstyleson as jsonc
 import re
+
+RE_SEP = '|'
 
 def load_training_file(ctx: TrainingContext) -> None:
 	content = '[]'
@@ -43,22 +47,24 @@ def format_raw_value(symbols: PlaceholderValue) -> None:
 def process_file_examples(ctx: TrainingContext) -> None:
 	for raw in ctx.file_examples:
 		valid = TrainingEntry.model_validate(raw)
-		if valid.source_laboratory in ctx.lab_histogram:
-			ctx.lab_histogram[valid.source_laboratory] += 1
+
+		if valid.laboratory_id in ctx.lab_histogram:
+			ctx.lab_histogram[valid.laboratory_id] += 1
 		else:
-			ctx.lab_histogram[valid.source_laboratory] = 1
+			ctx.lab_histogram[valid.laboratory_id] = 1
 		#if:
+		
 		if valid.placeholder_format in ctx.format_histogram:
 			ctx.format_histogram[valid.placeholder_format] += 1
 		else:
 			ctx.format_histogram[valid.placeholder_format] = 1
 		#if:
-		for symbol in valid.placeholder_values:
-			format_raw_value(symbol)
-		#for:
+
+		patterns = []
 		perm_count = 1
 		perm_denominators = [1] * len(valid.placeholder_values)
 		for idx, val in enumerate(valid.placeholder_values):
+			format_raw_value(val)
 			collection = get_label_token_collection(val.label)
 			perm_denominators[idx] = perm_count
 			if collection is not None:
@@ -66,11 +72,42 @@ def process_file_examples(ctx: TrainingContext) -> None:
 				perm_count *= max(1, len(raw_tokens))
 				val.formatted_values.extend(raw_tokens)
 			#if:
+			#TODO fix
+			symbols = [re.escape(item) for item in val.formatted_values]
+			patterns.append(f'({RE_SEP.join(symbols)})')
 		#for:
+
+		valid.pattern = ''
+		found_fields: set[int] = {x for x in range(len(valid.placeholder_values))}
+		format_iter = Formatter().parse(valid.placeholder_format)
+		for literal, field, spec, conversion in format_iter:
+			if len(literal) > 0:
+				assert valid.pattern is not None
+				valid.pattern += re.escape(literal)
+			#if:
+			if field is None: continue
+			idx = int(field)
+			found_fields.remove(idx)
+			valid.pattern += patterns[idx]
+		#for:
+		assert len(found_fields) == 0, f'Missing field {found_fields} in format {valid.placeholder_format}'
+
+		cnpj = re.sub(r'[^0-9]', '', valid.laboratory_id)
+		analyte = valid.placeholder_values[0].label
+		assert label_simplifying[analyte] == SimpleLabel.ANALYTE.value, f'First label \'{analyte}\' found in pattern \'{valid.placeholder_format}\' is not an analyte '
+		key = f'{analyte}@{cnpj}'
+		# print(f'{key[0:50]:50} {valid.pattern}')
+		if key in ctx.valid_examples:
+			ctx.valid_examples[key].append(valid)
+		else:
+			ctx.valid_examples[key] = [valid]
+		#if:
+		
 		for p in range(perm_count):
 			parsed = ''
 			entities: list[NEREntityType] = []
 			cursor = 0
+			found_fields: set[int] = {x for x in range(len(valid.placeholder_values))}
 			format_iter = Formatter().parse(valid.placeholder_format)
 			for literal, field, spec, conversion in format_iter:
 				if len(literal) > 0:
@@ -78,8 +115,9 @@ def process_file_examples(ctx: TrainingContext) -> None:
 					cursor += len(literal)
 				#if:
 				
-				assert field is not None, f'Missing field number in format {valid.placeholder_format}'
+				if field is None: continue
 				idx = int(field)
+				found_fields.remove(idx)
 				val = valid.placeholder_values[idx]
 				ent_label = val.label
 				simple_label = label_simplifying[val.label]
@@ -87,6 +125,15 @@ def process_file_examples(ctx: TrainingContext) -> None:
 				fmt_idx = (p // perm_denominators[idx]) % len(val.formatted_values)
 				token = val.formatted_values[fmt_idx]
 				parsed += token
+
+				if ent_label not in ctx.label_dictionary:
+					ctx.label_dictionary[ent_label] = {}
+				#if:
+				if token in ctx.label_dictionary[ent_label]:
+					ctx.label_dictionary[ent_label][token] += 1
+				else:
+					ctx.label_dictionary[ent_label][token] = 1
+				#if:
 
 				ent_start = cursor
 				ent_end = ent_start + len(token)
@@ -99,6 +146,7 @@ def process_file_examples(ctx: TrainingContext) -> None:
 					simple_label=simple_label,
 				))
 			#for:
+			assert len(found_fields) == 0, f'Missing field {found_fields} in format {valid.placeholder_format}'
 			ctx.parsed_examples.append(NERTrainingData(
 				value=parsed,
 				entities=entities,

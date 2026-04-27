@@ -6,6 +6,7 @@ from lib.utils.str_format import escape_braces
 from lib.utils.doc_number import match_to_number
 
 import pdfplumber
+import pymupdf
 import re
 
 class FormattedDocument(BaseModel):
@@ -14,9 +15,15 @@ class FormattedDocument(BaseModel):
     formatted_lines: list[list[str]] = []
 
     def open(self, path: str) -> None:
-        with pdfplumber.open(path) as f:
-            for page in f.pages:
-                raw_text = escape_braces(page.extract_text().lower())
+        with pymupdf.open(path) as f:
+            for page in f:
+                raw_text = escape_braces(
+                    str(page.get_text(
+                        'text',
+                        sort=True,
+                        flags=pymupdf.TEXT_INHIBIT_SPACES
+                    )).lower()
+                )
                 lines = raw_text.split('\n')
                 for ln in lines:
                     cursor = 0

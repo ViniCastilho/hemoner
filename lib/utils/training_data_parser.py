@@ -7,7 +7,9 @@ import spacy
 def create_spacy_doc(ctx: TrainingContext) -> None:
 	nlp = spacy.blank('pt')
 	db = DocBin()
-	samples = ctx.parsed_examples
+	samples = []
+	samples.extend(ctx.parsed_examples)
+	samples.extend(ctx.negative_examples)
 	if ctx.unit_size < 1:
 		count = math.ceil(ctx.unit_size * len(ctx.parsed_examples))
 		samples = random.sample(ctx.parsed_examples, count)

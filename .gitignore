@@ -1,5 +1,7 @@
 /.vscode
+/.venv
 /output
 /train.spacy
 __pycache__/
 *.py[cod]
+/data/documents/

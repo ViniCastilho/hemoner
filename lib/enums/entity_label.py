@@ -1,6 +1,6 @@
-from enum import Enum
+from enum import StrEnum
 
-class EntityLabel(Enum):
+class EntityLabel(StrEnum):
 	BLANK_VALUE = 'blank_value'
 	ABSOLUTE_VALUE = 'absolute_value'
 	ABSOLUTE_REFERENCE_INTERVAL_POINT = 'absolute_reference_interval_point'
@@ -20,6 +20,7 @@ class EntityLabel(Enum):
 	MEAN_CORPUSCULAR_HEMOGLOBIN_CONCENTRATION = 'mean_corpuscular_hemoglobin_concentration' # concentração corpuscular média de hemoglobina
 	RED_CELL_DISTRIBUTION_WIDTH = 'red_cell_distribution_width' # amplitude de distribuição dos glóbulos vermelhos
 	LEUKOCYTES = 'leukocytes' # leucócitos
+	BLASTS = 'blasts' # blastos
 	NEUTROPHILS = 'neutrophils' # neutrófilos
 	MYELOCYTES = 'myelocytes' # mielócitos
 	PROMYELOCYTES = 'promyelocytes' # promielócitos

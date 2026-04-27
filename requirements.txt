@@ -1,5 +1,8 @@
 jstyleson
 pdfplumber
+pymupdf
 pydantic
-spacy
+presidio-analyzer
+presidio-anonymizer
+spacy>=3.0
 tabulate

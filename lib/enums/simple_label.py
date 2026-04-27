@@ -1,6 +1,6 @@
-from enum import Enum
+from enum import StrEnum
 
-class SimpleLabel(Enum):
+class SimpleLabel(StrEnum):
 	ANALYTE = 'analyte'
 	VALUE = 'value'
 	POINT = 'point'
