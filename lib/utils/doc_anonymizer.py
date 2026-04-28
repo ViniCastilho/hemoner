@@ -27,8 +27,10 @@ analyzer = AnalyzerEngine(
 	supported_languages=[model['lang_code'] for model in nlp_models]
 )
 anon_operators = {
+	'URL': OperatorConfig('replace', {'new_value': '<url/>'}),
     'PERSON': OperatorConfig('replace', {'new_value': '<person/>'}),
 	'LOCATION': OperatorConfig('replace', {'new_value': '<location/>'}),
+	'ORGANIZATION': OperatorConfig('replace', {'new_value': '<organization/>'}),
 	'EMAIL_ADDRESS': OperatorConfig('replace', {'new_value': '<email_address/>'}),
 }
 

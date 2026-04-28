@@ -1,5 +1,5 @@
 import math
-
+from typing import cast
 from pydantic import BaseModel
 
 from lib.enums.regex import Regex
@@ -25,7 +25,7 @@ def process_doc_lines(path: str, tolerance: float = 3.0) -> list[str]:
     lines: list[str] = []
     with pymupdf.open(path) as doc:
         for page in doc:
-            raw = page.get_text('rawdict')
+            raw: dict = cast(dict, page.get_text('rawdict'))
             span_items: list[dict] = []
             for block in raw.get('blocks', []):
                 if block.get('type') != 0: continue
