@@ -1,3 +1,5 @@
+import jstyleson as jsonc
+
 from lib.classes.training_context import TrainingContext
 from lib.classes.placeholder_value import PlaceholderValue
 from lib.classes.training_entry import TrainingEntry
@@ -28,20 +30,21 @@ def load_training_file(ctx: TrainingContext) -> None:
 #def:
 
 def format_raw_value(symbols: PlaceholderValue) -> None:
-    for val in symbols.raw_values:
-        cursor = 0
-        formatted = ''
-        for match in re.finditer(Regex.DOCUMENT_NUMBER.value, val):
-            span = match.span()
-            prev = val[cursor:span[0]]
-            cursor = span[1]
-            num = match_to_number(match.group())
-            curr = determine_number_vocabulary(num)
-            formatted += prev + curr.value
-        #for:
-        formatted += val[cursor:]
-        symbols.formatted_values.append(formatted)
-    #for:
+	for val in symbols.raw_values:
+		cursor = 0
+		# print(symbols.label, val)
+		formatted = ''
+		for match in re.finditer(Regex.DOCUMENT_NUMBER.value, val):
+			span = match.span()
+			prev = val[cursor:span[0]]
+			cursor = span[1]
+			num = match_to_number(match.group())
+			curr = determine_number_vocabulary(num)
+			formatted += prev + curr.value
+		#for:
+		formatted += val[cursor:]
+		symbols.formatted_values.append(formatted)
+	#for:
 #def:
 
 def process_file_examples(ctx: TrainingContext) -> None:
@@ -153,4 +156,14 @@ def process_file_examples(ctx: TrainingContext) -> None:
 			))
 		#for:
 	#for:
+	allow_list: list[str] = []
+	for entity, tokens in ctx.label_dictionary.items():
+		for tkn in tokens:
+			allow_list.append(tkn)
+		#for:
+	#for:
+	content = jsonc.dumps(allow_list)
+	with open('data/generated/allow_list.json', 'w') as f:
+		f.write(content)
+	#with:
 #def:

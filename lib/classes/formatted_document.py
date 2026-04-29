@@ -148,6 +148,7 @@ class FormattedDocument(BaseModel):
     def open(self, path: str, tolerance: float = 3.0) -> None:
         lines = process_doc_lines(path, tolerance)
         for ln in lines:
+            ln = ''.join(c for c in ln if c.isprintable())
             cursor = 0
             placeholder = ''
             curr_raw_line = []

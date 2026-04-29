@@ -1501,5 +1501,278 @@
 			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
 		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} em {1}{2} {3} {4} a {5} {6} a {7}",
+		"placeholder_values": [
+			/*00*/ { "label": "erythrocytes", "raw_values": ["hemacias"] },
+			/*01*/ { "label": "magnitude_multiplier", "raw_values": ["milhoes"] },
+			/*02*/ { "label": "unit_of_measure", "raw_values": ["/mm 3"] },
+			/*03*/ { "label": "absolute_value" },
+			/*04*/ { "label": "absolute_reference_interval_min" },
+			/*05*/ { "label": "absolute_reference_interval_max" },
+			/*06*/ { "label": "absolute_reference_interval_min" },
+			/*07*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} em {1} {2} {3} a {4} {5} a {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "hemoglobin", "raw_values": ["hemoglobina"] },
+			/*01*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} em {1} {2} {3} a {4} {5} a {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "hematocrit", "raw_values": ["hematocrito"] },
+			/*01*/ { "label": "unit_of_measure", "raw_values": ["%"] },
+			/*02*/ { "label": "relative_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "relative_reference_interval_min" },
+			/*06*/ { "label": "relative_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} em {1} {2} {3} a {4}",
+		"placeholder_values": [
+			/*00*/ { "label": "mean_corpuscular_volume", "raw_values": ["vol. glob. media"] },
+			/*01*/ { "label": "unit_of_measure", "raw_values": ["fl"] },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} em {1} {2} {3} a {4}",
+		"placeholder_values": [
+			/*00*/ { "label": "mean_corpuscular_hemoglobin", "raw_values": ["hem. glob. media"] },
+			/*01*/ { "label": "unit_of_measure", "raw_values": ["pg"] },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} em {1} {2} {3} a {4}",
+		"placeholder_values": [
+			/*00*/ { "label": "mean_corpuscular_hemoglobin_concentration", "raw_values": ["c.h. glob. media"] },
+			/*01*/ { "label": "unit_of_measure", "raw_values": ["g/dl"] },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} em {1} {2} {3} a {4}",
+		"placeholder_values": [
+			/*00*/ { "label": "red_cell_distribution_width", "raw_values": ["rdw"] },
+			/*01*/ { "label": "unit_of_measure", "raw_values": ["%"] },
+			/*02*/ { "label": "relative_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} por {1} {2} {3} a {4}",
+		"placeholder_values": [
+			/*00*/ { "label": "leukocytes", "raw_values": ["leucócitos"] },
+			/*01*/ { "label": "unit_of_measure", "raw_values": ["mm³"] },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1} {2} {3} a {4} {5} a {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "neutrophils", "raw_values": ["neutrófilos"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1} {2} {3}",
+		"placeholder_values": [
+			/*00*/ { "label": "promyelocytes", "raw_values": ["promielócitos"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "relative_reference_interval_point" },
+			/*03*/ { "label": "absolute_reference_interval_point" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1} {2} {3}",
+		"placeholder_values": [
+			/*00*/ { "label": "myelocytes", "raw_values": ["mielócitos"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "relative_reference_interval_point" },
+			/*03*/ { "label": "absolute_reference_interval_point" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1} {2} {3}",
+		"placeholder_values": [
+			/*00*/ { "label": "metamyelocytes", "raw_values": ["metamielócitos"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "relative_reference_interval_point" },
+			/*03*/ { "label": "absolute_reference_interval_point" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1} {2} {3} a {4} {5} a {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "band_neutrophils", "raw_values": ["bastonetes"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1} {2} {3} a {4} {5} a {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "segmented_neutrophils", "raw_values": ["segmentados"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1} {2} {3} a {4} {5} a {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "eosinophils", "raw_values": ["eosinófilos"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1} {2} {3} a {4} {5} a {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "basophils", "raw_values": ["basófilos"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1} {2} {3} a {4} {5} a {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "lymphocytes", "raw_values": ["linfócitos típicos"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1} {2} {3}",
+		"placeholder_values": [
+			/*00*/ { "label": "atypical_lymphocytes", "raw_values": ["linfócitos reativos"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "relative_reference_interval_point" },
+			/*03*/ { "label": "absolute_reference_interval_point" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1} {2} {3} a {4} {5} a {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "monocytes", "raw_values": ["monócitos"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1}{2} {3} {4} a {5} {6} {7}",
+		"placeholder_values": [
+			/*00*/ { "label": "platelets", "raw_values": ["contagem de plaquetas (plt)"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "unit_of_measure", "raw_values": ["/ mm³"] },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "magnitude_multiplier", "raw_values": ["mil"] },
+			/*05*/ { "label": "absolute_reference_interval_max" },
+			/*06*/ { "label": "magnitude_multiplier", "raw_values": ["mil"] },
+			/*07*/ { "label": "unit_of_measure", "raw_values": ["/mm³"] }
+		]
+	},
+	{
+		"laboratory_name": "LIDI LABORATORIO DE INVESTIGACAO E DIAGNOSTICOS DE ITABUNA LTDA",
+		"laboratory_id": "42.715.268/0005-83",
+		"placeholder_format": "{0} {1}μ{2} {3} a {4} μ{5}",
+		"placeholder_values": [
+			/*00*/ { "label": "mean_platelet_volume", "raw_values": ["volume plaquetário médio (mpv)"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "unit_of_measure", "raw_values": ["μ³"] },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
+			/*05*/ { "label": "unit_of_measure", "raw_values": ["μ³"] }
+		]
 	}
 ]

@@ -2,7 +2,7 @@ from lib.classes.training_context import TrainingContext
 from lib.classes.formatted_document import FormattedDocument
 from lib.classes.training_entry import TrainingEntry
 from lib.classes.ner_training_data import NERTrainingData
-from lib.utils.doc_anonymizer import anonymize_text
+from lib.utils.doc_anonymizer import create_anonymizer
 from pathlib import Path
 
 import os
@@ -13,9 +13,11 @@ def locate_documents(root: str) -> list[Path]:
 #def:
 
 def extract_negative_examples(ctx: TrainingContext) -> None:
+    anonymizer = create_anonymizer()
     ctx.negative_examples = []
     files = locate_documents('data/documents/')
     for f in files:
+        if f.suffix != '.pdf': continue
         path = f.as_posix()
         fdoc = FormattedDocument()
         fdoc.open(path=path)
@@ -41,7 +43,7 @@ def extract_negative_examples(ctx: TrainingContext) -> None:
                 if found_label is not None: break
             #for:
             if found_label is None:
-                anon = anonymize_text('pt', ln)
+                anon = anonymizer.anonymize_text('pt', ln)
                 # print(f'ORIG: {ln}')
                 # print(f'ANON: {anon}')
                 ctx.negative_examples.append(NERTrainingData(
@@ -54,13 +56,10 @@ def extract_negative_examples(ctx: TrainingContext) -> None:
             #if:
         #for:
         left_count = len(patterns_left)
-        if left_count > 0:
-            print(f'{left_count:>3} REMAINING FOR {path}')
-            for pat in patterns_left:
-                print(pat)
-            #for:
-            # print(patterns_left)
-        #if:
+        print(f'{left_count:>3} REMAINING FOR {path}')
+        for pat in patterns_left:
+            print(pat)
+        #for:
         # break
     #for:
 #def:
