@@ -6,6 +6,7 @@ from lib.classes.training_entry import TrainingEntry
 from lib.classes.ner_training_data import NERTrainingData
 
 from lib.enums.regex import Regex
+from lib.enums.regex import alphabetic_only
 from lib.enums.simple_label import SimpleLabel
 from lib.enums.entity_label import EntityLabel
 
@@ -75,7 +76,6 @@ def process_file_examples(ctx: TrainingContext) -> None:
 				perm_count *= max(1, len(raw_tokens))
 				val.formatted_values.extend(raw_tokens)
 			#if:
-			#TODO fix
 			symbols = [re.escape(item) for item in val.formatted_values]
 			patterns.append(f'({RE_SEP.join(symbols)})')
 		#for:
@@ -156,12 +156,19 @@ def process_file_examples(ctx: TrainingContext) -> None:
 			))
 		#for:
 	#for:
-	allow_list: list[str] = []
+	allow_set: set[str] = set()
 	for entity, tokens in ctx.label_dictionary.items():
 		for tkn in tokens:
-			allow_list.append(tkn)
+			allow_set.add(tkn)
+			allow_set.add(alphabetic_only(tkn))
+			words = tkn.split()
+			for w in words:
+				allow_set.add(w)
+				allow_set.add(alphabetic_only(w))
+			#for:
 		#for:
 	#for:
+	allow_list: list[str] = [value for value in allow_set]
 	content = jsonc.dumps(allow_list)
 	with open('data/generated/allow_list.json', 'w') as f:
 		f.write(content)
