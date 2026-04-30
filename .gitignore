@@ -6,3 +6,5 @@ __pycache__/
 *.py[cod]
 /data/documents/
 /data/documents.*
+/data/output/
+/data/input/

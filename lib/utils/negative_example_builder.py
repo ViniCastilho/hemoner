@@ -13,7 +13,7 @@ def locate_documents(root: str) -> list[Path]:
 #def:
 
 def extract_negative_examples(ctx: TrainingContext) -> None:
-    anonymizer = create_anonymizer()
+    anonymizer = create_anonymizer('data/generated/allow_list.json')
     ctx.negative_examples = []
     files = locate_documents('data/documents/')
     for f in files:

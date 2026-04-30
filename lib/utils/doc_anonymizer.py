@@ -10,7 +10,7 @@ from lib.classes.anonymizer_context import AnonymizerContext
 from lib.classes.training_context import TrainingContext
 from lib.enums.regex import Regex
 
-def create_anonymizer() -> AnonymizerContext:
+def create_anonymizer(allow_path: str) -> AnonymizerContext:
 	nlp_models: list[dict[str, Any]] = [
 		{
 			'lang_code': 'pt',
@@ -31,9 +31,7 @@ def create_anonymizer() -> AnonymizerContext:
 		'EMAIL_ADDRESS': OperatorConfig('replace', {'new_value': '<email_address/>'}),
 	}
 	allow_list: list[str] = []
-	with open('data/generated/allow_list.json', 'r') as f:
-		allow_list = jsonc.loads(f.read())
-	#with:
+	with open(allow_path, 'r') as f: allow_list = jsonc.loads(f.read())
 	analyzer = AnalyzerEngine(
 		nlp_engine=nlp_engine,
 		supported_languages=[model['lang_code'] for model in nlp_models]

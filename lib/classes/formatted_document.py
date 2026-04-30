@@ -146,6 +146,9 @@ class FormattedDocument(BaseModel):
     formatted_lines: list[list[str]] = []
 
     def open(self, path: str, tolerance: float = 3.0) -> None:
+        self.placeholder_lines = []
+        self.raw_lines = []
+        self.formatted_lines = []
         lines = process_doc_lines(path, tolerance)
         for ln in lines:
             ln = ''.join(c for c in ln if c.isprintable())
