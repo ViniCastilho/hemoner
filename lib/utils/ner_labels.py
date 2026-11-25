@@ -111,5 +111,8 @@ label_simplifying: dict[EntityLabel, SimpleLabel] = {
 }
 
 def is_interval_degenerate(label: EntityLabel) -> bool:
-	return label == EntityLabel.ABSOLUTE_REFERENCE_INTERVAL_POINT or label == EntityLabel.RELATIVE_REFERENCE_INTERVAL_POINT
+	return (
+		label == EntityLabel.ABSOLUTE_REFERENCE_INTERVAL_POINT
+		or label == EntityLabel.RELATIVE_REFERENCE_INTERVAL_POINT
+	)
 #def:

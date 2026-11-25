@@ -10,7 +10,7 @@ from lib.classes.anonymizer_context import AnonymizerContext
 from lib.classes.training_context import TrainingContext
 from lib.enums.regex import Regex
 
-def create_anonymizer(allow_path: str) -> AnonymizerContext:
+def create_anonymizer(allow_path: str, score: float = 0.9) -> AnonymizerContext:
 	nlp_models: list[dict[str, Any]] = [
 		{
 			'lang_code': 'pt',
@@ -33,9 +33,62 @@ def create_anonymizer(allow_path: str) -> AnonymizerContext:
 	allow_list: list[str] = []
 	with open(allow_path, 'r') as f: allow_list = jsonc.loads(f.read())
 	analyzer = AnalyzerEngine(
+		default_score_threshold=score,
 		nlp_engine=nlp_engine,
 		supported_languages=[model['lang_code'] for model in nlp_models]
 	)
+	WORD = r"[^\W\d_]+(?:[-'][^\W\d_]+)*"
+	INITIAL = r"[^\W\d_]\.?"
+	NAME = rf"{WORD}(?:\s+(?:{INITIAL}\s+)?{WORD})+"
+	ID_PREFIX = r"(?:[^\s]+\s*/\s*)?[^\s]+\s*[-–—]\s*"
+
+	analyzer.registry.add_recognizer(PatternRecognizer(
+    	supported_entity="PERSON",
+    	supported_language="pt",
+    	patterns=[
+			# Dr., Dra., Dr(a)., Sr., Sra., Sr(a).
+			Pattern(
+				name="titled_person",
+				regex=(
+					rf"(?i)\b(?:dr|sr)\s*\.?\s*"
+					rf"(?:a|\(\s*a\s*\))?\.?\s*:?\s*"
+					rf"(?:{ID_PREFIX})?"
+					rf"{NAME}"
+				),
+				score=0.95,
+			),
+
+			# Nome.....: name name surname surname
+			Pattern(
+				name="name_field",
+				regex=(
+					rf"(?i)(?<=Nome: )"
+					rf"{NAME}"
+				),
+				score=0.95,
+			),
+
+			# Paciente: name name surname surname
+			Pattern(
+				name="patient_field",
+				regex=(
+					rf"(?i)(?<=Paciente: )"
+					rf"{NAME}"
+				),
+				score=0.95,
+			),
+
+			# Paciente name surname (without colon)
+			Pattern(
+				name="patient_without_colon",
+				regex=(
+					rf"(?i)(?<=Paciente )"
+					rf"{NAME}"
+				),
+				score=0.90,
+			),
+		],
+	))
 	anonymizer = AnonymizerEngine()
 	return AnonymizerContext(
 		nlp_models=nlp_models,

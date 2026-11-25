@@ -19,14 +19,15 @@ class AnonymizerContext(BaseModel):
     analyzer: AnalyzerEngine
     anonymizer: AnonymizerEngine
 
-    def anonymize_text(self, lang: str, data: str) -> str:
+    def anonymize_text(self, lang: str, data: str, score: float | None = None) -> str:
         return self.anonymizer.anonymize(
             analyzer_results=cast(
                 list[RecognizerResult],
                 self.analyzer.analyze(
                     text=data,
                     language=lang,
-                    allow_list=self.allow_list
+                    allow_list=self.allow_list,
+                    score_threshold=score,
                 ),
             ),
             text=data,

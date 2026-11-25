@@ -8,6 +8,6 @@ class Regex(Enum):
     EXCEPT_EUROPEAN_VALID = r'[^0-9,]'
 #class
 
-def alphabetic_only(data: str) -> str:
+def alphabetical_only(data: str) -> str:
     return ''.join(c for c in data if c.isalpha() or c == '\x20')
 #def:

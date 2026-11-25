@@ -1,3 +1,5 @@
+import json
+
 import jstyleson as jsonc
 
 from lib.classes.training_context import TrainingContext
@@ -6,11 +8,11 @@ from lib.classes.training_entry import TrainingEntry
 from lib.classes.ner_training_data import NERTrainingData
 
 from lib.enums.regex import Regex
-from lib.enums.regex import alphabetic_only
+from lib.enums.regex import alphabetical_only
 from lib.enums.simple_label import SimpleLabel
 from lib.enums.entity_label import EntityLabel
 
-from lib.types.ner_entity import NEREntityType
+from lib.types.ner_entity import NEREntity
 
 from lib.utils.doc_number import match_to_number
 from lib.utils.ner_labels import label_simplifying
@@ -49,6 +51,9 @@ def format_raw_value(symbols: PlaceholderValue) -> None:
 #def:
 
 def process_file_examples(ctx: TrainingContext) -> None:
+	allow_set: set[str] = set()
+	positive_duplicates = 0
+	miss_duplicates = 0
 	for raw in ctx.file_examples:
 		valid = TrainingEntry.model_validate(raw)
 
@@ -107,15 +112,20 @@ def process_file_examples(ctx: TrainingContext) -> None:
 		#if:
 		
 		for p in range(perm_count):
-			parsed = ''
-			entities: list[NEREntityType] = []
-			cursor = 0
+			parsed: str = ''
+			entities: list[NEREntity] = []
+			cursor: int = 0
+			miss_parsed: str = ''
+			miss_cursor: int = 0
 			found_fields: set[int] = {x for x in range(len(valid.placeholder_values))}
 			format_iter = Formatter().parse(valid.placeholder_format)
+			last_analyte = ''
 			for literal, field, spec, conversion in format_iter:
 				if len(literal) > 0:
 					parsed += literal
 					cursor += len(literal)
+					miss_parsed += literal
+					miss_cursor += len(literal)
 				#if:
 				
 				if field is None: continue
@@ -138,11 +148,31 @@ def process_file_examples(ctx: TrainingContext) -> None:
 					ctx.label_dictionary[ent_label][token] = 1
 				#if:
 
+				if len(last_analyte) > 0:
+					complete = last_analyte + literal
+					allow_set.add(complete)
+					allow_set.add(alphabetical_only(complete))
+					words = complete.split()
+					for w in words:
+						allow_set.add(w)
+						allow_set.add(alphabetical_only(w))
+					#for:
+				#if:
+
 				ent_start = cursor
 				ent_end = ent_start + len(token)
 				cursor = ent_end
 
-				entities.append(NEREntityType(
+				if simple_label == SimpleLabel.ANALYTE:
+					last_analyte = literal + token
+				else:
+					miss_parsed += token
+					miss_start = miss_cursor
+					miss_end = miss_start + len(token)
+					miss_cursor = miss_end
+				#if:
+
+				entities.append(NEREntity(
 					start=ent_start,
 					end=ent_end,
 					label=ent_label,
@@ -150,27 +180,42 @@ def process_file_examples(ctx: TrainingContext) -> None:
 				))
 			#for:
 			assert len(found_fields) == 0, f'Missing field {found_fields} in format {valid.placeholder_format}'
-			ctx.parsed_examples.append(NERTrainingData(
-				value=parsed,
-				entities=entities,
-			))
+			if parsed not in ctx.seen_examples:
+				ctx.parsed_examples.append(NERTrainingData(
+					value=parsed,
+					entities=entities,
+				))
+				ctx.seen_examples.add(parsed)
+			else:
+				positive_duplicates += 1
+			#if:
+			if miss_parsed not in ctx.seen_examples:
+				ctx.negative_examples.append(NERTrainingData(
+					value=miss_parsed,
+					entities=[],
+				))
+				ctx.seen_examples.add(miss_parsed)
+			else:
+				miss_duplicates += 1
+			#if:
 		#for:
 	#for:
-	allow_set: set[str] = set()
+	print(f'excluded {miss_duplicates} duplicate near-misses')
+	print(f'excluded {positive_duplicates} duplicate positive examples')
+	print(f'included {len(allow_set)} allowed words outside the label dictionary')
 	for entity, tokens in ctx.label_dictionary.items():
 		for tkn in tokens:
 			allow_set.add(tkn)
-			allow_set.add(alphabetic_only(tkn))
+			allow_set.add(alphabetical_only(tkn))
 			words = tkn.split()
 			for w in words:
 				allow_set.add(w)
-				allow_set.add(alphabetic_only(w))
+				allow_set.add(alphabetical_only(w))
 			#for:
 		#for:
 	#for:
 	allow_list: list[str] = [value for value in allow_set]
-	content = jsonc.dumps(allow_list)
 	with open('data/generated/allow_list.json', 'w') as f:
-		f.write(content)
+		json.dump(allow_list, f, ensure_ascii=True, indent='\t')
 	#with:
 #def:

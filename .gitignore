@@ -8,3 +8,4 @@ __pycache__/
 /data/documents.*
 /data/output/
 /data/input/
+/data/generated/train.json

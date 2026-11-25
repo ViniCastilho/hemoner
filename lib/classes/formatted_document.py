@@ -21,7 +21,11 @@ not_attach_left = {
     '-',
 }
 
-def process_doc_lines(path: str, tolerance: float = 3.0) -> list[str]:
+def process_doc_lines(
+    path: str,
+    tolerance: float = 3.0,
+    force_lower: bool = True,
+) -> list[str]:
     lines: list[str] = []
     with pymupdf.open(path) as doc:
         for page in doc:
@@ -131,7 +135,9 @@ def process_doc_lines(path: str, tolerance: float = 3.0) -> list[str]:
 
                 final_line = '\x20'.join(words).strip()
                 if len(final_line) > 0:
-                    lines.append(final_line.lower())
+                    lines.append(
+                        final_line.lower() if force_lower else final_line
+                    )
                 #if:
             #for:
             # print(f'smallest gap {smallest_gap}')
@@ -145,11 +151,20 @@ class FormattedDocument(BaseModel):
     raw_lines: list[list[str]] = []
     formatted_lines: list[list[str]] = []
 
-    def open(self, path: str, tolerance: float = 3.0) -> None:
+    def open(
+        self,
+        path: str,
+        tolerance: float = 3.0,
+        force_lower: bool = True,
+    ) -> None:
         self.placeholder_lines = []
         self.raw_lines = []
         self.formatted_lines = []
-        lines = process_doc_lines(path, tolerance)
+        lines = process_doc_lines(
+            path=path,
+            tolerance=tolerance,
+            force_lower=force_lower
+        )
         for ln in lines:
             ln = ''.join(c for c in ln if c.isprintable())
             cursor = 0

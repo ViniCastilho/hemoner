@@ -12,7 +12,7 @@ class EntityLabel(StrEnum):
 	RELATIVE_REFERENCE_INTERVAL_MAX = 'relative_reference_interval_max'
 	UNIT_OF_MEASURE = 'unit_of_measure'
 	MAGNITUDE_MULTIPLIER = 'magnitude_multiplier' # milhões, et cetera
-	ERYTHROCYTES = 'erythrocytes' # eritrócitoshemácias
+	ERYTHROCYTES = 'erythrocytes' # eritrócitos, hemácias
 	HEMOGLOBIN = 'hemoglobin' # hemoglobina
 	HEMATOCRIT = 'hematocrit' # hematócritos
 	MEAN_CORPUSCULAR_VOLUME = 'mean_corpuscular_volume' # volume corpuscular médio

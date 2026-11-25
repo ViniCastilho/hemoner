@@ -1,6 +1,6 @@
 from pydantic import BaseModel, ConfigDict
 
-from spacy import Language
+from spacy.language import Language
 from lib.classes.formatted_document import FormattedDocument
 from lib.classes.anonymizer_context import AnonymizerContext
 

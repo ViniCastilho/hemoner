@@ -1774,5 +1774,266 @@
 			/*04*/ { "label": "absolute_reference_interval_max" },
 			/*05*/ { "label": "unit_of_measure", "raw_values": ["μ³"] }
 		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}................: {1} {2}{3} {4} - {5}",
+		"placeholder_values": [
+			/*00*/ { "label": "erythrocytes", "raw_values": ["hemacias"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "magnitude_multiplier", "raw_values": ["milh"] },
+			/*03*/ { "label": "unit_of_measure", "raw_values": ["/mm3"] },
+			/*04*/ { "label": "absolute_reference_interval_min" },
+			/*05*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}.............: {1} {2} {3} - {4}",
+		"placeholder_values": [
+			/*00*/ { "label": "hemoglobin", "raw_values": ["hemoglobina"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "unit_of_measure", "raw_values": ["g%"] },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}.............: {1} {2} {3} - {4}",
+		"placeholder_values": [
+			/*00*/ { "label": "hematocrit", "raw_values": ["hematocrito"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}...................: {1} {2} {3} - {4}",
+		"placeholder_values": [
+			/*00*/ { "label": "mean_corpuscular_volume", "raw_values": ["v.c.m"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "unit_of_measure", "raw_values": ["pg"] },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}...................: {1} {2} {3} - {4}",
+		"placeholder_values": [
+			/*00*/ { "label": "mean_corpuscular_hemoglobin", "raw_values": ["h.c.m"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "unit_of_measure", "raw_values": ["u3"] },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}.................: {1} {2} {3} - {4}",
+		"placeholder_values": [
+			/*00*/ { "label": "mean_corpuscular_hemoglobin_concentration", "raw_values": ["c.h.c.m"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "unit_of_measure", "raw_values": ["%"] },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}...................: {1} {2} - {3}",
+		"placeholder_values": [
+			/*00*/ { "label": "red_cell_distribution_width", "raw_values": ["r.d.w"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "relative_reference_interval_min" },
+			/*03*/ { "label": "relative_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}................: {1} {2} {3} - {4}",
+		"placeholder_values": [
+			/*00*/ { "label": "leukocytes", "raw_values": ["leucocitos"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "unit_of_measure", "raw_values": ["/mm3"] },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}...............: {1} {2} {3} - {4} {5} - {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "neutrophils", "raw_values": ["neutrofilos"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}..............: {1} {2}",
+		"placeholder_values": [
+			/*00*/ { "label": "myelocytes", "raw_values": ["mielocitos"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "absolute_reference_interval_point" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}..........: {1} {2}",
+		"placeholder_values": [
+			/*00*/ { "label": "metamyelocytes", "raw_values": ["metamielocitos"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "absolute_reference_interval_point" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}..............: {1} {2} {3} - {4} {5} - {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "band_neutrophils", "raw_values": ["bastonetes"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}.............: {1} {2} {3} - {4} {5} - {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "segmented_neutrophils", "raw_values": ["segmentados"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}...............: {1} {2} {3} - {4} {5} - {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "eosinophils", "raw_values": ["eosinofilos"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}.................: {1} {2} {3} - {4} {5} - {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "basophils", "raw_values": ["basofilos"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}........: {1} {2} {3} - {4} {5} - {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "lymphocytes", "raw_values": ["linfocitos típicos"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}.......: {1} {2}",
+		"placeholder_values": [
+			/*00*/ { "label": "atypical_lymphocytes", "raw_values": ["linfocitos atípicos"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "absolute_reference_interval_point" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}.................: {1} {2} {3} - {4} {5} - {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "monocytes", "raw_values": ["monocitos"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}...............: {1} {2}",
+		"placeholder_values": [
+			/*00*/ { "label": "plasmocytes", "raw_values": ["plasmocitos"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "absolute_reference_interval_point" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}.................: {1} {2} {3} - {4} {5} - {6}",
+		"placeholder_values": [
+			/*00*/ { "label": "monocytes", "raw_values": ["monocitos"] },
+			/*01*/ { "label": "relative_value" },
+			/*02*/ { "label": "absolute_value" },
+			/*03*/ { "label": "relative_reference_interval_min" },
+			/*04*/ { "label": "relative_reference_interval_max" },
+			/*05*/ { "label": "absolute_reference_interval_min" },
+			/*06*/ { "label": "absolute_reference_interval_max" }
+		]
+	},
+	{
+		"laboratory_name": "SERVICO ESPECIALIZADO DE ANALISES CLINICAS ADAMANTINA S/S LTDA",
+		"laboratory_id": "50.115.393/0001-57",
+		"placeholder_format": "{0}.................: {1}{2} {3} - {4}{5}",
+		"placeholder_values": [
+			/*00*/ { "label": "platelets", "raw_values": ["plaquetas"] },
+			/*01*/ { "label": "absolute_value" },
+			/*02*/ { "label": "unit_of_measure", "raw_values": ["/mm3"] },
+			/*03*/ { "label": "absolute_reference_interval_min" },
+			/*04*/ { "label": "absolute_reference_interval_max" },
+			/*05*/ { "label": "unit_of_measure", "raw_values": ["/mm3"] }
+		]
 	}
 ]
