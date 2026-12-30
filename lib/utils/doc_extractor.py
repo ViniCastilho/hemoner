@@ -1,15 +1,22 @@
 import parse
 import jstyleson as jsonc
 import json
+import re
 
 from typing import Any
 from pathlib import Path
 from lib.classes.application_context import ApplicationContext
+from lib.classes.formatted_document import FormattedDocument
 from lib.types.json import JavaScriptObject
 
 def extract_file(ctx: ApplicationContext, path: Path, count: int) -> int:
 	# print(f'OPENING DOCUMENT {path}')
-	ctx.current_document.open(path.as_posix())
+	ctx.current_document.open(
+		path.as_posix(),
+		number_exemptions=ctx.number_exemptions,
+	)
+	# rawdoc = FormattedDocument()
+	# rawdoc.open(path=path.as_posix(), force_lower=False)
 	template_lines = ctx.current_document.placeholder_lines
 	formatted_lines = ctx.current_document.formatted_lines
 	raw_lines = ctx.current_document.raw_lines
@@ -28,6 +35,7 @@ def extract_file(ctx: ApplicationContext, path: Path, count: int) -> int:
 		parsed_spans = parsed.spans
 		for sp in doc_spans:
 			match = sp.text
+			# if bool(re.search(r'\d', sp.text)): print(f'sptext {match}')
 			for key, val in parsed_spans.items():
 				if val[0] == sp.start_char and val[1] == sp.end_char:
 					match = raw_lines[idx][key]

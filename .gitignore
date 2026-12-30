@@ -4,8 +4,11 @@
 /train.spacy
 __pycache__/
 *.py[cod]
-/data/documents/
-/data/documents.*
+
+/data/documents/*
+!/data/documents/.gitkeep
+
+/data/extra
 /data/output/
 /data/input/
 /data/generated/train.json

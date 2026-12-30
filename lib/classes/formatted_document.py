@@ -2,6 +2,7 @@ import math
 from typing import cast
 from pydantic import BaseModel
 
+from lib.classes.bitmask import BitMask
 from lib.enums.regex import Regex
 from lib.utils.ner_labels import determine_number_vocabulary
 from lib.utils.str_format import escape_braces
@@ -156,6 +157,7 @@ class FormattedDocument(BaseModel):
         path: str,
         tolerance: float = 3.0,
         force_lower: bool = True,
+        number_exemptions: set[str] = set()
     ) -> None:
         self.placeholder_lines = []
         self.raw_lines = []
@@ -171,19 +173,50 @@ class FormattedDocument(BaseModel):
             placeholder = ''
             curr_raw_line = []
             curr_formatted_line = []
-            for match in re.finditer(Regex.DOCUMENT_NUMBER.value, ln):
-                span = match.span()
-                group = match.group()
-                
-                prev = ln[cursor:span[0]]
-                cursor = span[1]
-                num = match_to_number(group)
-                curr = determine_number_vocabulary(num)
-
-                placeholder += prev + r'{}'
-                curr_raw_line.append(group)
-                curr_formatted_line.append(curr.value)
-            #for:
+            has_number = bool(re.search(r'\d', ln))
+            found_exemptions = BitMask(len(ln))
+            if has_number:
+                for ex in number_exemptions:
+                    for match in re.finditer(ex, ln):
+                        span = match.span()
+                        i0 = span[0]
+                        i1 = span[1]
+                        found_exemptions.paint(i0, (i1-i0))
+                    #for:
+                #for:
+                for match in re.finditer(Regex.DOCUMENT_NUMBER.value, ln):
+                    this_mask = BitMask(len(ln))
+                    span = match.span()
+                    i0 = span[0]
+                    i1 = span[1]
+                    this_mask.paint(span[0], (span[1]-span[0]))
+                    if not (this_mask & found_exemptions):
+                        # zero collision, must be replaced as usual
+                        group = match.group()                
+                        prev = ln[cursor:span[0]]
+                        cursor = span[1]
+                        num = match_to_number(group)
+                        curr = determine_number_vocabulary(num)
+        
+                        placeholder += prev + r'{}'
+                        curr_raw_line.append(group)
+                        curr_formatted_line.append(curr.value)
+                    #if:
+                #for:    
+            #if:
+            # for match in re.finditer(Regex.DOCUMENT_NUMBER.value, ln):
+            #     span = match.span()
+            #     group = match.group()
+            #     
+            #     prev = ln[cursor:span[0]]
+            #     cursor = span[1]
+            #     num = match_to_number(group)
+            #     curr = determine_number_vocabulary(num)
+            # 
+            #     placeholder += prev + r'{}'
+            #     curr_raw_line.append(group)
+            #     curr_formatted_line.append(curr.value)
+            # #for:
             placeholder += ln[cursor:]
             self.placeholder_lines.append(placeholder)
             self.raw_lines.append(curr_raw_line)

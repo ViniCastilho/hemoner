@@ -20,9 +20,16 @@ def extract_negative_examples(ctx: TrainingContext) -> None:
         if f.suffix != '.pdf': continue
         path = f.as_posix()
         fdoc = FormattedDocument()
-        fdoc.open(path=path)
+        fdoc.open(
+            path=path,
+            number_exemptions=ctx.number_exemptions
+        )
         rawdoc = FormattedDocument()
-        rawdoc.open(path=path, force_lower=False)
+        rawdoc.open(
+            path=path,
+            number_exemptions=ctx.number_exemptions,
+            force_lower=False,
+        )
         split_path = path.split('/')
         lab_id = f'@{split_path[-2]}'
         patterns_left: dict[str, list[str]] = {}

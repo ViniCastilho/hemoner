@@ -46,7 +46,18 @@ def format_raw_value(symbols: PlaceholderValue) -> None:
 			formatted += prev + curr.value
 		#for:
 		formatted += val[cursor:]
-		symbols.formatted_values.append(formatted)
+		# symbols.formatted_values.append(formatted) # (blown to smithereens)
+	#for:
+#def:
+
+def exempt_raw_values_with_numbers(ctx: TrainingContext, symbols: PlaceholderValue) -> None:
+	for val in symbols.raw_values:
+		has_number = bool(re.search(r'\d', val))
+		if has_number:
+			# could always add \b around whenever it becomes needed
+			# don't think it does for the 13 examples I have
+			ctx.number_exemptions.add(re.escape(val))
+		#if:
 	#for:
 #def:
 
@@ -73,15 +84,15 @@ def process_file_examples(ctx: TrainingContext) -> None:
 		perm_count = 1
 		perm_denominators = [1] * len(valid.placeholder_values)
 		for idx, val in enumerate(valid.placeholder_values):
-			format_raw_value(val)
+			exempt_raw_values_with_numbers(ctx, val)
 			collection = get_label_token_collection(val.label)
 			perm_denominators[idx] = perm_count
 			if collection is not None:
 				raw_tokens = [tkn.value for tkn in collection.tokens]
 				perm_count *= max(1, len(raw_tokens))
-				val.formatted_values.extend(raw_tokens)
+				val.raw_values.extend(raw_tokens)
 			#if:
-			symbols = [re.escape(item) for item in val.formatted_values]
+			symbols = [re.escape(item) for item in val.raw_values]
 			patterns.append(f'({RE_SEP.join(symbols)})')
 		#for:
 
@@ -102,7 +113,7 @@ def process_file_examples(ctx: TrainingContext) -> None:
 
 		cnpj = re.sub(r'[^0-9]', '', valid.laboratory_id)
 		analyte = valid.placeholder_values[0].label
-		assert label_simplifying[analyte] == SimpleLabel.ANALYTE.value, f'First label \'{analyte}\' found in pattern \'{valid.placeholder_format}\' is not an analyte '
+		assert label_simplifying[analyte] == SimpleLabel.ANALYTE.value, f'First label \'{analyte}\' found in pattern \'{valid.placeholder_format}\' is not an analyte'
 		key = f'{analyte}@{cnpj}'
 		# print(f'{key[0:50]:50} {valid.pattern}')
 		if key in ctx.valid_examples:
@@ -135,8 +146,8 @@ def process_file_examples(ctx: TrainingContext) -> None:
 				ent_label = val.label
 				simple_label = label_simplifying[val.label]
 				
-				fmt_idx = (p // perm_denominators[idx]) % len(val.formatted_values)
-				token = val.formatted_values[fmt_idx]
+				fmt_idx = (p // perm_denominators[idx]) % len(val.raw_values)
+				token = val.raw_values[fmt_idx]
 				parsed += token
 
 				if ent_label not in ctx.label_dictionary:
@@ -203,6 +214,11 @@ def process_file_examples(ctx: TrainingContext) -> None:
 	print(f'excluded {miss_duplicates} duplicate near-misses')
 	print(f'excluded {positive_duplicates} duplicate positive examples')
 	print(f'included {len(allow_set)} allowed words outside the label dictionary')
+	print(f'included {len(ctx.number_exemptions)} number exemptions from the labeled data')
+
+	with open('data/generated/number_exemptions.json', 'w') as f:
+		json.dump([ex for ex in ctx.number_exemptions], f, ensure_ascii=True, indent='\t')
+	#with:
 	for entity, tokens in ctx.label_dictionary.items():
 		for tkn in tokens:
 			allow_set.add(tkn)

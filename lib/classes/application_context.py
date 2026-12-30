@@ -14,4 +14,5 @@ class ApplicationContext(BaseModel):
 	output_path: str
 	nlp: Language
 	anonymizer: AnonymizerContext
+	number_exemptions: set[str] = set()
 #class:

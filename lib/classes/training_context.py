@@ -15,6 +15,7 @@ class TrainingContext(BaseModel):
 	lab_histogram: dict[str, int] = {}
 	negative_examples: list[NERTrainingData] = []
 	seen_examples: set[str] = set()
+	number_exemptions: set[str] = set()
 	
 	unit_size: float = 1.0
 #class:
